@@ -283,3 +283,22 @@ del.addEventListener("click", () => {
 })
 
 
+
+for (let i = 0; i < 21; i++) {
+  if (i % 2 == 0) {
+    console.log("even", i);
+
+  } else {
+    console.log("odd", i);
+  }
+
+
+}
+
+
+let sohel = [23, 14, 32, 75, 83, 93,]
+
+let s = sohel.slice(2)
+console.log(s);
+
+console.log(sohel);
