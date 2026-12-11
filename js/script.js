@@ -55,36 +55,35 @@ add.addEventListener("click", () => {
   else {
     let li = document.createElement("li")
 
+    let checkbox = document.createElement("input")
+    checkbox.type = "checkbox"
+
+
+
+    let span = document.createElement("span")
+    span.textContent = i
+
     let button = document.createElement("button")
     button.textContent = "delete"
     button.style.color = 'red'
 
-    let checkbox = document.createElement("input")
-    checkbox.type = "checkbox"
-
-    li.append(checkbox, i, button)
+    li.append(checkbox, span, button,)
     ul.appendChild(li)
-
     inp.value = ""
-
 
     button.addEventListener("click", () => {
       li.remove()
     })
+    checkbox.addEventListener("change", () => {
+      span.style.textDecoration = checkbox.checked ? "line-through" : " none"
+    })
   }
-
-
-
 })
 
-
 dlt.addEventListener("click", () => {
-
-  let s = document.querySelectorAll('input[type="checkbox"]:checked')
+  let s = ul.querySelectorAll('input[type="checkbox"]:checked')
   s.forEach((e) => {
-    
     e.closest("li").remove()
-
   })
 
 })
