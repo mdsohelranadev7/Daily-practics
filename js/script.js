@@ -151,4 +151,11 @@ stop.addEventListener("click", () => {
 })
 
 
-stop
+reset.addEventListener("click", () => {
+
+  clearInterval(timerid)
+  isrunning = false
+  min = sec = mili = 0
+  timerdisplay.textContent = "00:00:00"
+
+})
