@@ -87,3 +87,68 @@ dlt.addEventListener("click", () => {
   })
 
 })
+
+
+let timerdisplay = document.getElementById("timerdisplay")
+let start = document.getElementById("start")
+let stop = document.getElementById("stop")
+let reset = document.getElementById("reset")
+
+let min = 0
+let sec = 0
+let mili = 0
+let timerid;
+
+let isrunning = false
+
+
+function sp() {
+  timerid = setInterval(() => {
+    st()
+
+  }, 10)
+
+
+
+}
+
+
+function st() {
+  mili++
+  if (mili == 100) {
+    sec++
+    mili = 0
+    if (sec == 60) {
+      sec = 0
+      min++
+    }
+  }
+  let m = min < 10 ? `0${min}` : `${min}`
+  let s = sec < 10 ? `0${sec}` : `${sec}`
+  let mi = mili < 10 ? `0${mili}` : `${mili}`
+
+
+  timerdisplay.textContent = `${m}:${s}:${mi} `
+
+  return `${m}:${s}:${mi}`
+}
+
+
+
+start.addEventListener("click", () => {
+
+  if (isrunning) return
+  isrunning = true
+
+  sp()
+
+})
+
+stop.addEventListener("click", () => {
+  clearInterval(timerid)
+  isrunning = false
+
+})
+
+
+stop
