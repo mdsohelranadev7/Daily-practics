@@ -159,3 +159,36 @@ reset.addEventListener("click", () => {
   timerdisplay.textContent = "00:00:00"
 
 })
+
+
+
+
+
+
+let day = document.getElementById("day")
+let hour = document.getElementById("hour")
+let minit = document.getElementById("min")
+let secoun = document.getElementById("sec")
+
+let days = 3
+
+
+
+
+let s = Math.min(days / 4)
+console.log(s);
+
+
+
+
+function ap() {
+
+  const aa = async(() => {
+
+    const da = aw
+
+  })
+
+}
+
+
