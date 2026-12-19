@@ -221,9 +221,6 @@ finalresult.addEventListener("click", () => {
   else {
     console.log("F");
   }
-
-
-
   re.textContent = result
 
 
@@ -231,19 +228,199 @@ finalresult.addEventListener("click", () => {
 })
 
 
-const aa = [10, 25, 5, 80, 45];
-let ala = aa[0]
+// const aa = [10, 25, 5, 80, 45];
+// let ala = aa[0]
 
-for (let i = 0; i < aa.length; i++) {
-  if (aa[i] < ala) {
-    ala = aa[i]
+// for (let i = 0; i < aa.length; i++) {
+//   if (aa[i] < ala) {
+//     ala = aa[i]
+//   }
+
+
+// }
+
+
+// console.log(ala);
+
+
+let arr = [5, 6, 3, 4, 9, 8]
+
+let ne = arr[0]
+let secou = Infinity
+
+
+for (let i = 0; i < arr.length; i++) {
+
+  if (arr[i] > ne) {
+    ne = arr[i]
+    secou = ne
+
+
   }
+
+  console.log(ne);
+  // console.log(secou);
+}
+
+
+
+
+
+for (let i = 1; i < 21; i++) {
+
+  if (i % 2 == 0) {
+    console.log("even", i);
+  } else {
+    console.log("odd", i);
+  }
+
 
 
 }
 
 
-console.log(ala);
+let mark = 50
 
 
-le
+if (mark >= 80) {
+  console.log("A+");
+}
+else if (mark >= 70) {
+  console.log("A");
+}
+else if (mark >= 60) {
+  console.log("B");
+}
+else if (mark >= 50) {
+  console.log("C");
+}
+
+
+
+else {
+  console.log("Fail");
+}
+
+
+let a = 12
+let b = 15
+let c = 18
+
+
+
+let son = [10, 20, 40]
+
+let res = 0
+
+
+
+
+for (let i = 0; i < son.length; i++) {
+
+  res = res + son[i]
+
+
+}
+
+console.log(res);
+
+
+
+for (let i = 1; i < 31; i++) {
+
+  if (i % 3 == 0 && i % 5 == 0) {
+    console.log("FizzBuzz");
+  }
+  else if (i % 5 == 0) {
+    console.log("Buzz");
+  }
+  else if (i % 3 == 0) {
+    console.log("Fizz");
+  }
+
+  else {
+    console.log(i);
+  }
+
+}
+console.log("...............");
+
+
+function jog(a, b) {
+  return a + b
+
+}
+
+console.log(jog(5, 6));
+
+
+let jor = [1, 2, 3, 4, 5, 6, 7, 8]
+let o = []
+
+for (let i = 0; i < jor.length; i++) {
+  if (jor[i] % 2 == 0) {
+    o.push(jor[i])
+
+  }
+
+
+}
+
+console.log(o);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+let na = [3, 5, 2, 6, 18, 93]
+let p = []
+
+for (let i = 0; i < na.length; i++) {
+
+  if (na[i] % 3 == 0) {
+    p.push(na[i])
+  }
+
+
+
+}
+
+console.log(p);
+
+
+let nam = "sohel"
+
+let ser = nam.split("").reverse().join("")
+
+console.log(ser);
+
+let ss = nam.split()
+
+console.log(ss);
+
+function sls(e) {
+  let resu = ""
+
+  for (let i = e.length - 1; i >= 0; i--) {
+    resu = resu + e[i]
+
+
+  }
+
+
+  return resu
+
+
+}
+
+console.log(sls("sohel"));
