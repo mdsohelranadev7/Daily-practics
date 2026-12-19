@@ -192,3 +192,58 @@ function ap() {
 }
 
 
+let finalresult = document.getElementById("finalresult")
+let re = document.getElementById("re")
+
+let result = 50
+finalresult.addEventListener("click", () => {
+
+
+  if (result >= 80) {
+    console.log("A+");
+
+  } else if (result >= 70) {
+    console.log("A");
+  }
+  else if (result >= 60) {
+    console.log("B");
+  }
+  else if (result >= 50) {
+    console.log("C");
+  }
+  else if (result >= 33) {
+    console.log("D");
+  }
+  else if (result >= 100) {
+    console.log("your number is not allowed");
+  }
+
+  else {
+    console.log("F");
+  }
+
+
+
+  re.textContent = result
+
+
+
+})
+
+
+const aa = [10, 25, 5, 80, 45];
+let ala = aa[0]
+
+for (let i = 0; i < aa.length; i++) {
+  if (aa[i] < ala) {
+    ala = aa[i]
+  }
+
+
+}
+
+
+console.log(ala);
+
+
+le
