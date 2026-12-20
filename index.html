@@ -12,75 +12,41 @@
 
 <body>
 
-   <h1 id="display">0</h1>
-   <button id="inc">increment</button>
-   <button id="dec">decerement</button>
+   <div class="quiz-container w-120 border ml-[50%] -translate-x-1/2  p-10">
 
+      <h2 class="pb-5">JavaScript Quiz</h2>
 
+      <h3 id="quesbox"> this is the dummy question</h3>
 
-   <section>
-      <input id="inp" type="text">
-      <button id="add">Add</button>
-      <button id="dlt">Delete All</button>
-      <ul id="ul"></ul>
-   </section>
+      <div id="box">
 
+         <div class="">
+            <input class="op" id="option1" type="radio" value="a" name="option">
+            <label for="option1"> option 1</label>
+         </div>
 
-   <div class="">
-      <h2 id="timerdisplay">00:00:00</h2>
-      <button id="start">start</button>
-      <button id="stop">stop</button>
-      <button id="reset">reset</button>
-   </div>
+         <div class="">
+            <input class="op" id="option2" type="radio" value="b" name="option">
+            <label for="option2"> option 2</label>
+         </div>
 
+         <div class="">
+            <input class="op" id="option3" type="radio" value="c" name="option">
+            <label for="option3"> option 3</label>
+         </div>
 
+         <div class="">
+            <input class="op" id="option4" type="radio" value="d" name="option">
+            <label for="option4"> option 4</label>
+         </div>
 
+      </div>
 
-   <div class="m-5 bg-amber-500">
-      <button class="border rounded-2xl bg-red-400">AC</button>
-      <button>%</button>
-      <button>x</button>
-      <button>/</button>
-      <button>9</button>
-      <button>8</button>
-      <button>7</button>
-      <button>*</button>
-      <button>6</button>
-      <button>5</button>
-      <button>4</button>
-      <button>-</button>
-      <button>3</button>
-      <button>2</button>
-      <button>1</button>
-      <button>+</button>
-   </div>
+      <p id="score">Score: 0</p>
 
-
-   <div class=" border w-80 text-center ml-[50%] p-10">
-      <h3 class="uppercase text-2xl text-red-500 ">timer count</h3>
-      <button id="day">00</button>
-      <button id="hour">00</button>
-      <button id="minit">00</button>
-      <button id="secoun">00</button>
-   </div>
-
-
-
-
-
-   <div class="">
-
-      <input type="text">
-
-      <h3 id="re"></h3>
-
-      <button id="finalresult">Result</button>
-
-
+      <button id="next" class="w-full bg-blue-600  my-3">Next</button>
 
    </div>
-
-
 
 
 
