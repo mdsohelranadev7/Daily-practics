@@ -1,4 +1,12 @@
 @import "tailwindcss";
 
+ul,
+li,
+a {
+    text-decoration: none;
+}
 
-
+span{
+    display: flex;
+    flex-direction: column;
+}
