@@ -7,7 +7,7 @@ let ul = document.getElementById("ul")
 
 function aa() {
 
-  let inp = input.value
+  let inp = input.value.trim()
 
   let li = document.createElement("li")
   let del = document.createElement("button")
@@ -19,20 +19,70 @@ function aa() {
   ul.appendChild(li)
   del.addEventListener("click", (s) => {
 
-
-
     li.remove()
 
-  })
 
-  s.re
+  })
+  input.value = ""
+
+
 }
+
+input.addEventListener("keydown", (w) => {
+  if (w.key === "Enter")
+    aa()
+})
 
 function delall() {
-  
+  ul.replaceChildren()
 
- 
+
 }
 
 
 
+let ar = [1, 3, 2, 3, 4, 3, 4, 5, 2, 5]
+let ne = []
+
+
+let sa = ar.filter((s) => {
+  if (!ne.includes(s)) {
+    ne.push(s)
+    return true
+  }
+  else {
+    return false
+  }
+
+})
+
+console.log(sa);
+
+
+let ka = [2, 5, 9, 9, 4, 8, 4, 5]
+
+let n = []
+
+let ow = ka.forEach((s) => {
+  if (!n.includes(s)) {
+    n.push(s)
+  }
+
+})
+
+console.log(n);
+
+
+
+let iw = [2, 5, 9, 9, 4, 8, 4, 5];
+
+let q = []
+
+iw.filter((s) => {
+  if (!q.includes(s)) {
+    q.splice(s)
+  }
+
+})
+
+console.log(q);
