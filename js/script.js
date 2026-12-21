@@ -1,3 +1,5 @@
+
+
 const ques = [
   {
     que: 'what is markup language',
@@ -31,6 +33,7 @@ const ques = [
 
 
 let quesbox = document.getElementById("quesbox")
+let next = document.getElementById("next")
 let op = document.querySelectorAll(".op")
 
 
@@ -46,9 +49,40 @@ const loadfunction = () => {
   op[1].nextElementSibling.innerText = data.b
   op[2].nextElementSibling.innerText = data.c
   op[3].nextElementSibling.innerText = data.d
+}
 
+const getans = () => {
+  const ans = getanswer()
+}
+
+
+function getanswer() {
+  op.forEach((s) => {
+    if (s.checked) {
+      console.log(s.value);
+    }
+
+  })
 
 }
 
+
+
+
 loadfunction()
+
+
+
+
+
+const ls = async () => {
+  const da = await fetch('https://dummyjson.com/products')
+
+  const us = await da.json()
+
+  console.log(us);
+}
+
+
+ls()
 
