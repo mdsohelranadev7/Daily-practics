@@ -86,3 +86,53 @@ iw.filter((s) => {
 })
 
 console.log(q);
+
+
+let int = document.getElementById("int")
+let copy = document.getElementById("copy")
+let color = document.getElementById("color")
+let bg = document.getElementById("bg")
+
+
+function newclor() {
+  let red = Math.floor(Math.random() * 256)
+  let green = Math.floor(Math.random() * 256)
+  let blue = Math.floor(Math.random() * 256)
+
+
+  return `rgb(${red},${green},${blue})`
+
+
+
+}
+
+
+
+
+
+
+color.addEventListener("click", () => {
+
+  let c = newclor()
+  int.value = c
+
+  bg.style.background = c
+
+
+
+})
+
+copy.addEventListener("click", () => {
+  navigator.clipboard.writeText(int.value)
+  
+  copy.textContent = "copied"
+  setTimeout(() => {
+    
+    copy.textContent = "copy"
+}, 1000);
+
+
+
+
+
+})
