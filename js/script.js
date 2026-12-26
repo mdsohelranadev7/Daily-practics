@@ -66,7 +66,7 @@ async function prom() {
     const sa = await data.json()
   if(!sa.products) throw new Error("product ")
 
-    console.log(sa.produc);
+    console.log(sa.products   );
 
   } catch (error) {
     document.body.textContent = "ডেটা আনা যায়নি, আবার চেষ্টা করুন।";
